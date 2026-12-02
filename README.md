@@ -4,6 +4,7 @@ SALFI のアプリのサポート・プライバシーポリシー・利用規�
 
 - URL: `https://apps.salfi.org/`（`https://yukichi-coder.github.io/salfi-site/` からも転送される）
 - 勝手にアイドル資格試験！: `katte-shikaku/idol/`（`support/`、`privacy/`、`terms/`）
+- 勝手に就活資格試験！: `katte-shikaku/shukatsu/`（`support/`、`privacy/`、`terms/`）。公開 URL は `https://apps.salfi.org/katte-shikaku/shukatsu/support/`、`https://apps.salfi.org/katte-shikaku/shukatsu/privacy/`、`https://apps.salfi.org/katte-shikaku/shukatsu/terms/`。内容は private リポジトリ `katte-shikaku-shukatsu` のアプリの実際の動きに合わせる（データの扱いが変わったら、コードに合わせて直す）
 - まほうのよみときドリル: `yomitoki/drill/`（`support/`、`privacy/`、`terms/`）
 - Fourgive: `fourgive/`（`support/`、`privacy/`、`terms/`）。シリーズではない単独のアプリなので、種類の階層は置かない
 - 契約書チェック準備AI: `keiyaku-check/`（`support/`、`terms/`、`privacy/`、`tokushoho/`＝特定商取引法に基づく表記）。単独のアプリなので種類の階層は置かない
