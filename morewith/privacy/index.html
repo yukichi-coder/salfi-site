@@ -59,9 +59,9 @@
 
 <h2>4. 無料で試せる分（Apple の DeviceCheck）</h2>
 <p>購読していない方は、次の 2 つを無料で試せます。このときにだけ、本アプリは Apple から受け取った「端末の印」（DeviceCheck のトークン。その場かぎりの文字列で、運営者にはどの端末か分かりません）をサーバーに送ります。</p>
-<p><strong>(1) 自分の仕事のカード 1 週間分（端末 1 台につき 1 度）</strong>: 一覧から選んだ仕事でも、自分で入れた仕事でも試せます。どちらか合わせて 1 度です。自分で入れる仕事の登録は 3 回までです（断られた分も数えます）。AI を使う依頼は合わせて 12 回までで、作れなかった依頼も数えます。使える期限は 30 日です。</p>
+<p><strong>(1) 自分の仕事のカード 1 週間分（端末 1 台につき 1 度）</strong>: 一覧から選んだ仕事でも、自分で入れた仕事でも試せます。どちらか合わせて 1 度です。自分で入れる仕事の登録は 3 回までです（断られた分も数えます）。AI を使う依頼は合わせて 12 回までで、作れなかった依頼も数えます（仕事を入れる画面の「次へ」と、下の (2) は数えません）。使える期限は 30 日です。</p>
 <p>サーバーは端末の印を Apple に渡し、この端末で無料の分をもう使ったかを聞きます。まだなら「使った」という印を Apple の側に付け、合い言葉を返します。アプリは、購入の取引の番号の代わりにこの合い言葉を送ります。サーバーに置くのは、合い言葉を元に戻せない形にした値と、残りの回数と期限だけで、30 日で消えます。</p>
-<p><strong>(2) 舞台の国のおためし（端末 1 台につき月 1 枚）</strong>: 「あなたのこと」を送るスイッチを入れて、カードの舞台の国を選んだ方が、「試しに 1 枚」を押したときに、言語・一覧の仕事・立場の段・舞台の国と、端末の印を送ります。サーバーは Apple に、今月の分を使ったかを聞き、使ったという印を付けます。端末ごとの記録は、サーバーに置きません。全体の費用の上限に達した月は、試せないことがあります。</p>
+<p><strong>(2) 舞台の国のおためし（端末 1 台につき月 1 枚）</strong>: 「あなたのこと」を送るスイッチを入れて、カードの舞台の国を選んだ方が、「この国の場面で 1 枚読んでみる」を押したときに、言語・一覧の仕事・立場の段・舞台の国と、端末の印を送ります。サーバーは Apple に、今月の分を使ったかを聞き、使ったという印を付けます。端末ごとの記録は、サーバーに置きません。全体の費用の上限に達した月は、試せないことがあります。</p>
 <p>端末の印そのものや、人の情報は、サーバーに置きません。Apple の側には、この端末で無料の分を使ったという印が 2 つまで残ります（アプリを削除しても残ります。Apple の扱いは Apple のポリシーによります）。</p>
 
 <h2>5. AI の会社への受け渡し</h2>
@@ -85,7 +85,7 @@
 <p>頼みすぎと使いすぎを防ぐため、サーバーは次のものを置きます。購読の番号や合い言葉は元に戻せない形にした値で扱い、番号そのもの・頼んだ内容・カードの文面は置きません。</p>
 <ul>
   <li>1 分までの短い時間の回数（1 分ほどで消えます）</li>
-  <li>購読ごとに、その月・週・日に AI に使った費用の額と、1 週間に作った配る束の数（最後に書いてから 40 日で消えます）</li>
+  <li>購読ごとに、その月・週・日に AI に使った費用の額と、1 週間に作った 12 枚の配る束の数（最後に書いてから 40 日で消えます）</li>
   <li>購読を確かめた結果（購読の番号を元に戻せない形にした値と、プランの種類。1 時間で消えます）</li>
   <li>仕事の問いを作った 1 日の回数（2 日で消えます）</li>
   <li>無料の分の全体の費用と枚数（だれの分かは分かりません。40 日で消えます）</li>
@@ -106,6 +106,7 @@
   <li><strong>通知</strong>: 利用者が「知らせる」を選んだときだけ、iPhone の中で 7 日先までを予約して鳴らします（1 日 1 回まで。その日もう読んでいれば出しません。文面は「今日の 1 枚があります。」だけ）。通知のためのサーバーは使わず、外へは何も送りません。アプリを開かない日が 7 日続くと止まります。アプリの「しつらえ」（右端の紙をめくった所）と iPhone の設定で、いつでも止められます。</li>
   <li><strong>ウィジェット</strong>: ホーム画面に、今日の 1 枚の場面の文か、読了のハンコと余韻の文を出します。ホーム画面を見た人にも見えます。</li>
   <li><strong>端末の傾き</strong>: カードの紙のつやを動かすために、紙が見えている間だけ iPhone の傾き（重力の向き）を読みます。保存も送信もしません。</li>
+  <li><strong>クリップボード</strong>: 「余韻帳」の文を長く押して選んだときだけ、その 1 文（名前を入れていれば、名前も入ります）を iPhone のクリップボードに置きます。ほかの機器には渡さない設定で、アプリは外へ送りません。</li>
   <li>カメラ・写真・位置情報・連絡先・マイクは使いません。</li>
 </ul>
 
@@ -155,12 +156,12 @@
   <li>Settings: language, chosen job, position level, themes you want to read more of, looks (color set, stamp, letter paper, paper color and stamp color), and reminder time</li>
   <li>What you enter in "More about you": name, working or student, position, workplace type, school year, club, gender, whether you have a partner, whether you are married, family, the country your cards are set in, whether you want to be a gentleman/lady, where your cards start (position level), how much to mix other scenes, and the "send" switch. <strong>This name field is never sent anywhere</strong>; it is only used on your iPhone to put your name into the cards.</li>
   <li>Which relationship cards you chose to read, and whether you turned off work cards (never sent anywhere)</li>
-  <li>Days you read, the content of cards you read (so you can read them again), read counts, delivered cards, and what-if cards you made (which what-if and week)</li>
+  <li>Days you read, the content of cards you read (so you can read them again), read counts, received cards, and what-if cards you made (which what-if and week)</li>
   <li>Decks you received (including card text), decks you made, which received cards you read and when, and the marks you put on them, and records of decks you distributed (deck ID, stop passphrase, expiry, copy of the text)</li>
   <li>When your free trial period started and was last checked; the passphrase and remaining uses of the one-time free allowance, and whether you requested and finished its week of cards; and when you can next request a sample card for a country setting</li>
   <li>The AI-cleaned versions of jobs and relationships you registered, their signatures, and a one-sentence description AI wrote when you registered a job (Section 3). What you typed is not kept.</li>
   <li>A copy of today's card for the widget (date, language, looks, scene text, whether you read it today, and the short closing line shown after reading)</li>
-  <li>Type book: which types you received, in what order and week, and which side; and, for subscribers, the text of "Your version" cards you made</li>
+  <li>Pattern book: which types you received, in what order and week, and which side; and, for subscribers, the text of "Your version" cards you made</li>
   <li>The job and position, or the relationship name, a card was made for (kept with the card to show its setting)</li>
   <li>Small records used only for display, such as whether you have seen a tip</li>
 </ul>
@@ -178,7 +179,7 @@
   <li><strong>Your purchase transaction ID</strong> (to check with Apple that you are subscribed)</li>
   <li>Only when the "send" switch in "More about you" is on: the items you chose from lists (working or student, position, workplace type, school year, club, gender, partner, married, family, the country your cards are set in, gentleman/lady, scene mix). Your name is not sent. <strong>The switch is off by default</strong>, and when it is off none of these are attached.</li>
   <li>When you make one what-if card, the chosen what-if's ID</li>
-  <li>When a subscriber makes "Your version" in the type book: only the language, the type's ID and side, job, position level, and purchase transaction ID. "More about you" is not attached.</li>
+  <li>When a subscriber makes "Your version" in the Pattern book: only the language, the type's ID and side, job, position level, and purchase transaction ID. "More about you" is not attached.</li>
   <li>When you use a job or relationship you registered, its AI-cleaned version, its signature, and (for relationships) which side you are on</li>
 </ul>
 <p>When requesting the week of cards with the one-time free allowance (Section 4), the same items are sent, with the passphrase instead of the purchase transaction ID.</p>
@@ -196,16 +197,16 @@
 
 <h2>4. Free samples (Apple DeviceCheck)</h2>
 <p>Non-subscribers can try the two items below for free. Only in these cases, the App sends the server a "device token" from Apple (a DeviceCheck token: a one-time string that does not tell the operator which device it is).</p>
-<p><strong>(1) One week of cards for your job (once per device)</strong>: for a job you chose from the list or one you entered yourself; the two share a single free week. You can register a self-entered job up to 3 times, including refused ones. Requests that use AI are limited to 12 in total, including ones that fail. The allowance is usable for 30 days.</p>
+<p><strong>(1) One week of cards for your job (once per device)</strong>: for a job you chose from the list or one you entered yourself; the two share a single free week. You can register a self-entered job up to 3 times, including refused ones. Requests that use AI are limited to 12 in total, including ones that fail (tapping "Next" while entering a job and item (2) below are not counted). The allowance is usable for 30 days.</p>
 <p>The server passes the device token to Apple to ask whether this device has already used the free allowance. If not, it sets a "used" flag at Apple and returns a passphrase, which the App sends instead of a purchase transaction ID. The server keeps only an irreversible hash of the passphrase, the remaining uses, and the expiry, deleted after 30 days.</p>
-<p><strong>(2) A sample card for a country setting (one a month per device)</strong>: if you have turned on sending "More about you" and chosen a country for your cards, tapping the button for one sample card sends your language, the job chosen from the list, position level, the country, and the device token. The server asks Apple whether this month's sample has been used and sets a flag. The server keeps no per-device record. Samples may be unavailable in months when the overall cost limit is reached.</p>
+<p><strong>(2) A sample card for a country setting (one a month per device)</strong>: if you have turned on sending "More about you" and chosen a country for your cards, tapping "Read one card set in this country" sends your language, the job chosen from the list, position level, the country, and the device token. The server asks Apple whether this month's sample has been used and sets a flag. The server keeps no per-device record. Samples may be unavailable in months when the overall cost limit is reached.</p>
 <p>The server does not keep the device token or any personal information. Apple keeps up to two flags showing that this device has used the free items, even if you delete the App (Apple's handling is governed by Apple's policy).</p>
 
 <h2>5. Sharing with AI companies</h2>
 <p>The server passes data to the following AI companies through Cloudflare AI Gateway. The App never talks to AI companies directly.</p>
 <table>
   <tr><th>When</th><th>To</th><th>What</th></tr>
-  <tr><td>Creating weekly cards, the free week, country samples, what-if cards, "Your version" in the type book, or distributed decks</td><td>OpenAI</td><td>Instructions for writing cards (built from the items in Sections 2, 4, and 7; "More about you" is included as fixed wording only for weekly cards, the free week, and what-if cards when the send switch is on. Country samples include only the country. It is never included for "Your version" or distributed decks)</td></tr>
+  <tr><td>Creating weekly cards, the free week, country samples, what-if cards, "Your version" in the Pattern book, or distributed decks</td><td>OpenAI</td><td>Instructions for writing cards (built from the items in Sections 2, 4, and 7; "More about you" is included as fixed wording only for weekly cards, the free week, and what-if cards when the send switch is on. Country samples include only the country. It is never included for "Your version" or distributed decks)</td></tr>
   <tr><td>Adding a language to, or remaking a card in, a distributed deck</td><td>OpenAI</td><td>That deck's card text and instructions</td></tr>
   <tr><td>Registering a job or relationship</td><td>OpenAI (cleaning), Anthropic and Google (checking)</td><td>OpenAI: the text you typed and the answers you chose. Anthropic and Google: the text you typed, the answers you chose, and the cleaned version</td></tr>
   <tr><td>Tapping "Next" while entering a job</td><td>OpenAI</td><td>Instructions for writing questions, built from the job name, language, and whether you are working, a student, or other</td></tr>
@@ -222,7 +223,7 @@
 <p>To prevent too many requests and overuse, the server keeps the following. Subscription IDs and passphrases are handled as irreversible hashes; the IDs themselves, what you requested, and card text are not stored.</p>
 <ul>
   <li>Request counts over windows of up to one minute (gone after about a minute)</li>
-  <li>Per subscription, the AI cost used that month, week, and day, and the number of distributed decks made that week (deleted 40 days after the last update)</li>
+  <li>Per subscription, the AI cost used that month, week, and day, and the number of 12-card distributed decks made that week (deleted 40 days after the last update)</li>
   <li>The result of a subscription check (a hash of the subscription ID and the plan; deleted after 1 hour)</li>
   <li>The number of times job questions were written that day (deleted after 2 days)</li>
   <li>The overall cost and number of free cards (not linked to anyone; deleted after 40 days)</li>
@@ -243,6 +244,7 @@
   <li><strong>Notifications</strong>: only if you choose reminders, they are scheduled on your iPhone up to 7 days ahead (at most once a day, skipped if you already read that day; the text is only "Today's card is ready."). No notification server is used and nothing is sent out. They stop after 7 days without opening the App. You can turn them off at any time in the App's Settings (behind the right edge of the page) or in iPhone Settings.</li>
   <li><strong>Widget</strong>: it shows today's scene text, or your finished stamp and the closing line, on the Home Screen. Anyone who sees your Home Screen can see it.</li>
   <li><strong>Device tilt</strong>: read only while a card's paper is visible, to move the sheen on the paper (direction of gravity only). Not stored or sent.</li>
+  <li><strong>Clipboard</strong>: only when you long-press and choose a line in "Closing lines", that one line (including your name if you entered one) is placed on your iPhone's clipboard. It is set not to be shared with your other devices, and the App does not send it anywhere.</li>
   <li>The App does not use the camera, photos, location, contacts, or microphone.</li>
 </ul>
 
@@ -260,7 +262,7 @@
 <ul>
   <li>To stop sending "More about you", turn off its "send" switch.</li>
   <li>You can delete jobs and relationships you registered and decks you received in the App. You can stop topic decks you distributed in the App (the App sends the deck ID and passphrase, and the deck is deleted from the server). The passphrase is kept in the App, so if you delete the App you can no longer stop the deck and it remains until it expires. Links for decks of cards included in the App store nothing on the server, so there is nothing to stop (and they cannot be stopped).</li>
-  <li>You can erase "More about you", delivered cards, reading records, and similar data without deleting the App, using "Erase what you entered" in the App's Settings.</li>
+  <li>You can erase "More about you", received cards, reading records, and similar data without deleting the App, using "Erase what you entered" in the App's Settings.</li>
   <li>Records on your iPhone are removed when you delete the App.</li>
   <li>To request deletion of information the operator holds (support emails), email <a href="mailto:support@salfi.org">support@salfi.org</a>. The operator's server holds only distributed decks (deleted after 90 days, or immediately when stopped), records of the one-time free allowance (deleted after 30 days), and the usage and cost counts in Section 6 (deleted after 40 days at the longest), none of which are linked to a name or email address.</li>
   <li>The operator cannot delete iPhone backups, decks other people received, or Apple's DeviceCheck flag.</li>
